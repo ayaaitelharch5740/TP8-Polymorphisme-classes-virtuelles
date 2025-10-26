@@ -16,7 +16,7 @@ Moteur de rendu 3D:
 
 Système de plugins de traitement de texte :
 
-![Exécution 2](images/Ex3.PNG)
+![Exécution 3](images/Ex3.PNG)
 
 ---
 
